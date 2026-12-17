@@ -1,0 +1,1 @@
+I confirm that this lab work is my own, my repository is accessible to the instructor, and any AI help is honestly recorded in my AI Use Log. I understand that if the instructor finds any of these statements is not true, this lab will receive a grade of 0.
